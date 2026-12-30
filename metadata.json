@@ -1,0 +1,6 @@
+{
+  "name": "ALL NAME BD",
+  "description": "An editorial world recipe archive featuring authentic dishes from Bangladesh and countries across every continent, with servings scaling, unit conversion, and guided cook mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
